@@ -1,0 +1,47 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Model weights (too large for GitHub)
+*.pt
+*.pth
+*.cbm
+*.onnx
+
+# Videos (too large for GitHub)
+input_videos/
+output_videos/
+*.mp4
+*.avi
+*.mov
+*.mkv
+
+# Images/GIFs (keep pics/ for README)
+# pics/ is kept intentionally
+
+# Report PDF
+report/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Jupyter
+.ipynb_checkpoints/
